@@ -27,7 +27,7 @@ dependencies = [
     "torchaudio>=2.2.0",
     "torchcodec>=0.1.0",
     "tqdm>=4.66.0",
-    "onnx>=1.21.0",
+    "onnx>=1.22.0",
 ]
 
 [project.optional-dependencies]
